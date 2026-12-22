@@ -33,7 +33,7 @@ export default function LoginPage() {
 
   return (
     <Layout>
-      <Layout.Content>
+      <Layout.Content style={{ minHeight: '100vh' }}>
         <Row justify="center">
           <Col xs={22} sm={16} md={12} lg={8} xl={6}>
             <Result icon={<TeamOutlined />} title="User Management" subTitle="Start your journey" />
