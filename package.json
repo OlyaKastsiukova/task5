@@ -9,7 +9,7 @@
     "start": "node src/app.js"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=22.12.0"
   },
   "dependencies": {
     "@ant-design/icons": "^6.3.4",
